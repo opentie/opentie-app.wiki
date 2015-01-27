@@ -1,5 +1,4 @@
 # デフォルトAPI routing一覧  
------
 
 ## default environment
 |key|value|
@@ -8,7 +7,8 @@
 | :domain | set you |
 | :port | set you |
 | :root | (:domain):(:port) |
------
+
+## routing
 | Method | URI | description |
 |:--------:|:--------|:--------|
 |GET| (:root)/api/v1/login(.:format)| ログインに必要な情報を返却 |
