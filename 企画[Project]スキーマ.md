@@ -5,4 +5,3 @@
 | ID         | id       | uuid                     |                                            |
 | 企画番号   | number   | integer                  |                                            |
 | 企画状態   | status   | enum{`active`, `frozen`} |                                            |
-| 企画責任者 | delegate | uuid(Account)            | 責任者が複数人いるケースで困る(東工大など) |
